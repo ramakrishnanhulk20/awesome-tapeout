@@ -120,7 +120,7 @@ https://github.com/spongemochi/tapetape-bot-sdk · MIT · npm `tapetape-bot` · 
 An SDK for bots that live inside the TapeTape encrypted messenger. The bot prints an invite link; a user opens it in
 TapeTape, the bot becomes their friend, and they chat with it. The bot sees the user's wallet address (the TapeTape
 identity address) but can never move funds. Finished bots can be listed in the TapeTape Bot Store
-(https://tapetape-bots.pages.dev) through the "submit a bot" issue form in the SDK repo.
+(https://tapeai.store) through the "submit a bot" issue form in the SDK repo.
 
 Pick it when the user wants notifications, alerts, a chat interface to a service, or anything users should reach from
 their chat list. Prefer it over notify-bot when users should be able to talk back.
